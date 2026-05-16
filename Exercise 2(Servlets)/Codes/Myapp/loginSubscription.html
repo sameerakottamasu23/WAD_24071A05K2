@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Subscription Plan</title>
+    <style>
+        body {
+            margin: 40px;
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+        }
+
+        h2 {
+            margin-bottom: 28px;
+        }
+
+        form {
+            margin-top: 18px;
+            margin-bottom: 28px;
+        }
+
+        label,
+        select,
+        input {
+            font-size: 16px;
+        }
+
+        select {
+            padding: 6px 10px;
+            margin-left: 8px;
+        }
+
+        input[type="submit"] {
+            margin-top: 8px;
+            padding: 8px 16px;
+            cursor: pointer;
+        }
+
+        p {
+            margin-top: 32px;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Select Subscription Plan</h2>
+
+<form action="SubscriptionServlet" method="post">
+    <label>Select Plan:</label>
+    <select name="plan">
+        <option value="basic">Basic</option>
+        <option value="standard">Standard</option>
+        <option value="premium">Premium</option>
+    </select>
+    <br><br>
+    <input type="submit" value="Check Amount">
+</form>
+<p>&copy; 24071A05K2</p>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
